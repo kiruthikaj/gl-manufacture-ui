@@ -1,0 +1,171 @@
+/* ── Tabs ── */
+.em-tabs {
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+/* ── Toast ── */
+.em-toast {
+  position: fixed;
+  top: 80px;
+  right: 24px;
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  animation: em-slide-in 0.2s ease;
+}
+
+@keyframes em-slide-in {
+  from { transform: translateX(16px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+/* ── Date / month input ── */
+.em-date-input {
+  border: 1.5px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 0.85rem;
+  color: #444;
+  background: #fafafa;
+  cursor: pointer;
+  outline: none;
+}
+
+.em-date-input:focus {
+  border-color: #ff6b9d;
+}
+
+/* ── Attendance legend chips ── */
+.em-att-legend {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.em-chip {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.em-chip-present { background: #d1fae5; color: #065f46; }
+.em-chip-absent  { background: #fee2e2; color: #7f1d1d; }
+.em-chip-half    { background: #fef9c3; color: #713f12; }
+.em-chip-none    { background: #f3f4f6; color: #6b7280; }
+
+/* ── Employee avatar cell ── */
+.em-emp-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.em-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff6b9d, #a78bfa);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+/* ── Not-marked badge ── */
+.em-badge-none {
+  background: #f5f5f5;
+  color: #aaa;
+}
+
+/* ── Attendance mark buttons ── */
+.em-mark-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.em-mark-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #e8e8e8;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #fafafa;
+  color: #888;
+  transition: all 0.15s;
+}
+
+.em-mark-btn:hover {
+  opacity: 0.82;
+}
+
+.em-mark-present { border-color: #6ee7b7; color: #065f46; background: #f0fdf4; }
+.em-mark-half    { border-color: #fde68a; color: #92400e; background: #fffbeb; }
+.em-mark-absent  { border-color: #fca5a5; color: #7f1d1d; background: #fff5f5; }
+
+.em-mark-active-present { background: #34d399 !important; color: white !important; border-color: #34d399 !important; }
+.em-mark-active-half    { background: #fbbf24 !important; color: white !important; border-color: #fbbf24 !important; }
+.em-mark-active-absent  { background: #f87171 !important; color: white !important; border-color: #f87171 !important; }
+
+/* ── Wages meta row ── */
+.em-wage-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 0.85rem;
+  color: #666;
+  flex-wrap: wrap;
+}
+
+/* ── Pay button ── */
+.em-pay-btn {
+  padding: 5px 14px !important;
+  font-size: 0.8rem !important;
+}
+
+/* ── Inline payment form row ── */
+.em-pay-expand-row td {
+  background: #fafafa;
+  padding: 10px 12px !important;
+}
+
+.em-pay-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.em-pay-label {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.em-pay-input {
+  border: 1.5px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  color: #444;
+  outline: none;
+  width: 130px;
+}
+
+.em-pay-input:focus {
+  border-color: #ff6b9d;
+}
+
+.em-pay-note {
+  width: 190px;
+}
