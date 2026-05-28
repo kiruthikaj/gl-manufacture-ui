@@ -1,0 +1,33 @@
+storage: ./.verdaccio/storage
+plugins: ./.verdaccio/plugins
+
+web:
+  title: Local Verdaccio
+
+auth:
+  htpasswd:
+    file: ./.verdaccio/htpasswd
+
+uplinks:
+  npmjs:
+    url: https://registry.npmjs.org/
+    strict_ssl: false
+
+packages:
+  "@*/*":
+    access: $all
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+
+  "**":
+    access: $all
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+
+server:
+  keepAliveTimeout: 60
+
+log:
+  - { type: stdout, format: pretty, level: http }
